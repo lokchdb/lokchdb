@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Hi, I'm [Your Name]</h1>
-  <h3>Data Analyst | Turning raw data into decisions that matter</h3>
+  <h1>Hi, I'm Daniel Lok </h1>
+  <h3>Data Analyst | Turning raw data into insights </h3>
 
   <p>
     <a href="mailto:YourEmailHere">
