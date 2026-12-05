@@ -1,3 +1,4 @@
+<img src="github-banner-wide.svg" alt="Daniel Lok - Data Analyst | Business Intelligence" width="100%">
 <div align="center">
   <h1>Hi, I'm Daniel Lok </h1>
   <h3>Data Analyst | Turning raw data into insights </h3>
