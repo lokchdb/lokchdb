@@ -23,8 +23,7 @@
 
 ### About Me
 
-I am a Data Analyst with a BCS-accredited diploma, trained in the full data pipeline from raw extraction and cleaning through to statistical insight, machine learning, and stakeholder-ready visualisations.  
-I care about doing analysis that is honest, reproducible, and actually useful.
+I am a results-driven Data Analyst skilled in SQL, Python, Power BI, Tableau, and Excel. I transform complex data into actionable insights through analysis, reporting, dashboard development, and process optimisation.
 
 Currently open to full-time Data Analyst roles.
 
@@ -37,8 +36,7 @@ Currently open to full-time Data Analyst roles.
 
 - Data Analyst
 - Business Intelligence Analyst
-- Junior to Mid-level positions
-- Remote or hybrid preferred
+- Entry-level to Junior positions
 
 ### Tech Stack
 
@@ -67,13 +65,11 @@ Currently open to full-time Data Analyst roles.
 
 | Area | What I can do |
 |------|---------------|
-| Data Wrangling | Cleaning, reshaping, and preparing messy datasets with Pandas and Excel |
-| SQL | Writing complex queries, joins, CTEs, subqueries, and aggregations |
-| Visualisation | Interactive dashboards in Power BI and Tableau; publication-ready plots in Matplotlib and Seaborn |
-| Statistics | Descriptive stats, hypothesis testing, confidence intervals, time series |
-| Machine Learning | Supervised and unsupervised models, evaluation metrics, introduction to neural networks |
-| Communication | Translating findings for non-technical stakeholders and storytelling with data |
-| Ethics | Privacy-aware practice, bias identification, and fairness in analytical decisions |
+| Data Analysis | EDA, Data Cleaning, Data Validation, KPI Tracking, Trend Analysis |
+| Business Intelligence | Dashboard Development, Data Visualisation, Reporting, Performance Analysis |
+| Process Improvement | Data Quality, Workflow Optimisation, Process Improvement, Transaction Analysis |
+| Communication | Stakeholder Management, Cross-Functional Collaboration, Problem Solving, Attention to Detail |
+| Tools & Technologies | SQL, Python (Pandas), Power BI, Tableau, Advanced Excel, Microsoft Office, CRM Systems |
 
 ### Featured Projects
 
@@ -85,36 +81,12 @@ Currently open to full-time Data Analyst roles.
 
 ### Key Achievements
 
-- Completed a BCS-accredited Data Analysis Diploma
-- Built end-to-end analysis projects from raw data to stakeholder-ready insights
-- Developed interactive dashboards and clear visualisations
-- Applied statistical methods and introductory machine learning techniques
-- Focused on reproducible and ethical data practice
+- Delivered end-to-end data projects involving data cleaning, analysis, visualisation, and reporting to support data-driven decision-making.
+- Applied SQL, Python, Excel, and BI tools to transform complex datasets into actionable insights.
+- Developed interactive dashboards and visualisations to identify trends, track performance, and communicate findings effectively.
+- Utilised statistical analysis and predictive modelling techniques to solve business and operational challenges.
+- Improved data quality and analytical outcomes through data validation, process optimisation, and structured problem-solving.
 
-### Professional Strengths
-
-- Strong attention to data quality and accuracy
-- Ability to turn complex findings into clear insights
-- Comfortable working with both technical and non-technical stakeholders
-- Structured and methodical approach to analysis
-- Continuous learning mindset
-
-### How I Work
-
-1. Understand the business question and data available
-2. Clean and prepare the data carefully
-3. Explore patterns and test hypotheses
-4. Build clear visualisations and models
-5. Communicate findings in a way that supports decisions
-6. Document the process for reproducibility
-
-### Currently Learning & Goals
-
-- Advanced SQL and data modelling
-- Deeper statistical methods and machine learning
-- Advanced Power BI and Tableau techniques
-- Building a stronger portfolio with real-world datasets
-- Improving storytelling and stakeholder communication
 
 ### GitHub Stats
 
@@ -125,9 +97,9 @@ Currently open to full-time Data Analyst roles.
 
 ### Education & Certifications
 
-- BCS Accredited Data Analysis Diploma
-- CompTIA Data+
-- BCS Business Analysis Foundation
+Data Analyst Programme | ITonlinelearning | 2026 
+CompTIA Data+ | CompTIA | 2026 
+Bachelor’s Degree in MIS | Hong Kong Baptist University | Hong Kong | September 2019 – July 2023
 
 ### Contact
 
